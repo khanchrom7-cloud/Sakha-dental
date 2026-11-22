@@ -117,7 +117,7 @@ class SakhaPublicAndAuthRepository(
 
     suspend fun resolveCurrentUserRole(): UserRole {
         val user = auth.currentUser ?: return UserRole.GUEST
-        if (user.isEmailVerified && user.email.equals(OWNER_EMAIL, ignoreCase = true)) {
+        if (user.isEmailVerified && user.email?.lowercase() in OWNER_EMAILS) {
             return UserRole.SUPER_ADMIN
         }
         return try {
@@ -828,6 +828,7 @@ class SakhaPublicAndAuthRepository(
 
     companion object {
         private const val TAG = "SakhaPublicAuthRepo"
-        const val OWNER_EMAIL = "khanchrom7@gmail.com"
+        const val OWNER_EMAIL = "drsediq.sakha240i@gmail.com"
+        val OWNER_EMAILS = setOf("drsediq.sakha240i@gmail.com", "khanchrom7@gmail.com")
     }
 }

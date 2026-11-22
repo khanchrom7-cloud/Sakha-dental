@@ -54,7 +54,7 @@ async function seedStaffRoles() {
     });
     await db.collection("staff_roles").doc(ADMIN_UID).set({
       uid: ADMIN_UID,
-      email: "khanchrom7@gmail.com",
+      email: "drsediq.sakha240i@gmail.com",
       displayName: "Dr. Ghulam Sediq Sakha",
       role: "SUPER_ADMIN",
       active: true,

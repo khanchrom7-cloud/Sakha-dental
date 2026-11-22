@@ -50,7 +50,7 @@
 ---
 
 ## 4. Setup & Operations Guide
-- **First-Time Super Admin Bootstrap:** Sign in with the owner Google account (`khanchrom7@gmail.com`) -> tap **Initialize** on the one-time protected setup banner to seed `/clinic_bootstrap/lock`, initial Clinic Profile, Doctor Profile, Public Services, and Internal Pricing.
+- **First-Time Super Admin Bootstrap:** Sign in with the owner Google account (`drsediq.sakha240i@gmail.com` or `khanchrom7@gmail.com`) -> tap **Initialize** on the one-time protected setup banner to seed `/clinic_bootstrap/lock`, initial Clinic Profile, Doctor Profile, Public Services, and Internal Pricing.
 - **Website & Doctor Profile Publishing:** Super Admin -> **Control Panel** -> **Clinic/Web CMS** or **Doctor CMS** -> update content and toggle `Published`. Guest Portal, Patient Portal, and Website Preview update in real time.
 - **Backups & Offline Sync:** Super Admin -> **Control Panel** -> **Backup & Audit** -> **Create Backup** exports full JSON snapshots to `/backups`; **Sync Now** flushes pending Room offline actions.
 - **External Integrations Notice:** Live Google Sign-In, cloud Firestore sync, and Firebase AI Logic calls depend on network connectivity, user authentication on a device with Google Play Services, and active Firebase billing/App Check configuration in production.
